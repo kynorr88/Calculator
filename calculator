@@ -1,0 +1,20 @@
+import time
+
+try:
+    ttl1 = float(input('Enter first number: '))
+    ttl2 = float(input('Enter second number: '))
+except ValueError:
+    print("You can't write here a word")
+else:
+    print('Wait 3 sec')
+    time.sleep(3)
+    if ttl1 == 0 or ttl2 == 0:
+        print("You can't use 0 for multiplication")
+    else:
+        print('Your result of multiplication:', ttl1 * ttl2)
+    if ttl1 == 0 or ttl2 == 0:
+        print("You can't use 0 for division")
+    else:
+        print('Your result of division:', ttl1 / ttl2)
+    print('Your result of addition:', ttl1 + ttl2)
+    print('Your result of subtraction:', ttl1 - ttl2)
