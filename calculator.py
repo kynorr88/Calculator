@@ -4,7 +4,7 @@ try:
     num1 = float(input('Enter first number: '))
     num2 = float(input('Enter second number: '))
 except ValueError:
-    print("You can't write here a word")
+    print("Please enter valid numbers.")
 else:
     print('Wait 3 sec')
     time.sleep(3)
