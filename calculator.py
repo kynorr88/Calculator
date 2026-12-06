@@ -8,13 +8,10 @@ except ValueError:
 else:
     print('Wait 3 sec')
     time.sleep(3)
-    if num1 == 0 or num2 == 0:
-        print("You can't use 0 for multiplication")
-    else:
         print('Your result of multiplication:', num1 * num2)
-    if num1 == 0 or num2 == 0:
-        print("You can't use 0 for division")
-    else:
-        print('Your result of division:', num1 / num2)
+    if num2 == 0:
+    print("You can't divide by zero.")
+else:
+    print('Your result of division:', num1 / num2)
     print('Your result of addition:', num1 + num2)
     print('Your result of subtraction:', num1 - num2)
